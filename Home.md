@@ -12,3 +12,7 @@ PRs
 ## Serverless Framework
 
 - [Serverless Framework Sample](https://github.com/littlemex/aws-samples/pull/7)
+
+## ML
+
+- [推論パイプラインノートブック](https://github.com/littlemex/aws-samples/pull/8)
