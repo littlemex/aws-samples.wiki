@@ -17,3 +17,7 @@ PRs
 ## ML
 
 - [推論パイプラインノートブック](https://github.com/littlemex/aws-samples/pull/8)
+
+## Tools
+
+- [cred.sh](https://gist.github.com/littlemex/02d3460970a3b28c2f53305d6bdbc910)
